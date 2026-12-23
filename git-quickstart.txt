@@ -2,4 +2,4 @@ Git quick start
 
  git status > to check status
  git add    > to stage change
- git commit > to commit change
+ git commit > to commit change.
